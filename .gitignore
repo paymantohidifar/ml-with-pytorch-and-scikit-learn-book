@@ -11,3 +11,6 @@ materials/
 # Python
 __pycache__/
 *.pyc
+
+# Raw data
+notebooks/ch18/data/**
